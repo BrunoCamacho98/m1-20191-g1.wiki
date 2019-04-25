@@ -16,7 +16,7 @@
 >
 | Stakeholder | Necesidades | Entregables |
 | ------------| :-----------:|-----------|
-|Ing. Walter Cueva | . Evaluar los entregables del proyecto | |
+|Ing. Walter Cueva | - Evaluar los entregables del proyecto | |
 
 ---
 
