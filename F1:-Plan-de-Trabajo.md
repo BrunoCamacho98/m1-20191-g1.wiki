@@ -16,7 +16,7 @@
 >
 | Stakeholder | Necesidades | Entregables |
 | ------------| :-----------:|-----------|
-|Ing. Walter Cueva | - Evaluar los entregables del proyecto | - Plan de Proyecto - Cronograma de Proyecto |
+|Ing. Walter Cueva | - Evaluar los entregables del proyecto | * Plan de Proyecto * Cronograma de Proyecto |
 
 ---
 
