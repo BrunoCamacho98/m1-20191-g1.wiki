@@ -13,7 +13,8 @@
 ## Breve Descripción del Proyecto
 >
 ## Principales Interesados
->
+| Stakeholder | Necesidades | Entregables |
+|Ing. Walter Cueva | Evaluar los entregables del proyecto | |
 ---
 | Requisitos Generales y Restricciones|Riesgos principales | 
 | ------------- |:-------------:| 
