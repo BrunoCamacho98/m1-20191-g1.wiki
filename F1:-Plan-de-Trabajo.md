@@ -1,6 +1,6 @@
 # Project Charter
 ## Nombre del Proyecto
->
+> Implementación de un Dashboard Analítico de datos para la detección de problemas cardiovasculares
 ---
 ## Justificación
 >
