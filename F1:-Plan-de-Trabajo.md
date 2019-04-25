@@ -16,8 +16,8 @@
 >
 | Stakeholder | Necesidades | Entregables |
 | ------------| :-----------:|-----------|
-|Ing. Walter Cueva | - Evaluar los entregables del proyecto | +Plan de ProyectoCronograma de Proyecto |
-
+| Ing. Walter Cueva | - Evaluar los entregables del proyecto | + Plan de ProyectoCronograma de Proyecto |
+| ------------| -----------|-----------|
 ---
 
 | Requisitos Generales y Restricciones|Riesgos principales | 
