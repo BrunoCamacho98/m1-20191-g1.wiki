@@ -18,7 +18,7 @@
 ## Equipo del proyecto
 >
 |Rol|Miembro|Responsabilidades|
-|:---:|---- |----|
+|:------:|---------- |----|
 |Jefe de Proyecto|<ul><li>Camacho Vega, Bruno Aarón</li><li>Waku Campos, Edson Satoshi</li></ul>| <ul><li>Gestionar y dirigir el proyecto buscando el cumplimiento de los objetivos, el cronograma y el alcance del proyecto.</li><li>Obtener información en base a las referencias encontradas.</li><li>Velar por el desarrollo y cumplimiento del proyecto.</li><li>Es el responsable de los resultados del proyecto.</li></ul>
 ---
 ## Principales Interesados
