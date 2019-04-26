@@ -1,6 +1,6 @@
 # Project Charter
 ## Nombre del Proyecto
-> Implementación de un Dashboard Analítico de datos para la detección de problemas cardiovasculares
+> Implementación de un Dashboard Analítico de datos para la detección de problemas cardiovasculares.
 ---
 ## Breve Descripción del Proyecto
 >
@@ -30,10 +30,10 @@
 | Ing. Walter Cueva | - Evaluar los entregables del proyecto | <ul><li>Plan de Proyecto</li><li>Cronograma de Proyecto</li><li>Código fuente</li><li>Infografía</li><li>Videos de demostración</li></ul>  |
 
 ---
-
-| Requisitos Generales y Restricciones|Riesgos principales | 
+## Requisitos Generales y Restricciones
+| Riesgos principales| Descripción | 
 | ------------- |:-------------:| 
-| asda      | asd | 
+| Tiempo de desarrollo del proyecto    | El desarrollo del proyecto se llevará a cabo durante un ciclo académico (4 meses). | 
 
 
 
