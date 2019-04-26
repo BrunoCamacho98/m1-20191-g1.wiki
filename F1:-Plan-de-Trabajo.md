@@ -1,9 +1,9 @@
 # Project Charter
 ## Nombre del Proyecto
-> Implementación de un Dashboard Analítico de datos para la detección de problemas cardiovasculares.
+> Implementación de un Dashboard Analítico de datos para la detección de probables problemas cardiovasculares.
 ---
 ## Breve Descripción del Proyecto
->
+> Mediante el uso de redes Bayesianas se determinará la probabilidad, de una persona, de sufrir alguna enfermedad cardiovascular. Esta probabilidad aumentará o disminuirá a medida que se van analizando los resultados obtenidos en sus exámenes y/o diagnósticos realizados. 
 ---
 ## Alcance
 > El proyecto considerará lo siguiente:
