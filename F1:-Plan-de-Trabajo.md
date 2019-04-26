@@ -5,6 +5,12 @@
 ## Breve Descripción del Proyecto
 >
 ---
+## Alcance
+> El proyecto considerará lo siguiente:
+* Implementación de una plataforma de análisis de datos.
+* Investigación en el área de conocimiento de ciencia de los datos.
+* Desarrollo de un proyecto de análisis de datos utilizando una metodología.
+---
 ## Justificación
 >
 
@@ -18,7 +24,7 @@
 ## Equipo del proyecto
 >
 |Rol|Miembro|Responsabilidades|
-|:---------:|----------------  |----|
+|:---------:|-----------  |----|
 |Jefe de Proyecto|<ul><li>Camacho Vega, Bruno Aarón</li><li>Waku Campos, Edson Satoshi</li></ul>| <ul><li>Gestionar y dirigir el proyecto buscando el cumplimiento de los objetivos, el cronograma y el alcance del proyecto.</li><li>Obtener información en base a las referencias encontradas.</li><li>Velar por el desarrollo y cumplimiento del proyecto.</li><li>Es el responsable de los resultados del proyecto.</li></ul>|
 |Gerente Proyecto| <ul><li>Walter Cueva</li></ul>|<ul><li>Monitoreo y control del proyecto durante sus distintas etapas.</li><li>Evaluar el desarrollo del proyecto</li></ul>|
 
@@ -32,7 +38,7 @@
 ---
 ## Requisitos Generales y Restricciones
 | Riesgos principales| Descripción | 
-| ------------- |:-------------:| 
+| ------------- |------------- | 
 | Tiempo de desarrollo del proyecto    | El desarrollo del proyecto se llevará a cabo durante un ciclo académico (4 meses). | 
 
 
