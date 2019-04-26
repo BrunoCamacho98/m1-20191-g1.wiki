@@ -12,14 +12,13 @@
 * Desarrollo de un proyecto de análisis de datos utilizando una metodología.
 ---
 ## Justificación
->
-
+> En el Perú, se ha visto un incremento exponencial de enfermedades crónicas no transmisibles, las **Enfermedades Cardiovasculares** representan una de las causas de mortalidad en el mundo.  Sin embargo, la mayoría de la población desconoce cuales son los factores de riesgo que pueden llevar a dichas enfermedades. Es vital el conocimiento de estos factores, ya que muchos de estos son corregibles.
+---
 | Objetivos Estrategicos|Criterios de Exito | 
 | ------------- |:-------------:| 
-| asda      | asd | 
+|<ul><li> Mejorar la precisión del análisis, con el transcurso de examenes realizados   </li></u>  | <ul><li> Diseño de la plataforma terminado de acuerdo a los requerimientos dados </li><li> Completar una integración estable sin errores de la plataforma </li><li> Proyecto finalizado dentro del tiempo estipulado </li></ul>| 
 
----
-#Organización del Proyecto
+## Organización del Proyecto
 ---
 ## Equipo del proyecto
 >
